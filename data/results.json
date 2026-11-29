@@ -247,25 +247,6 @@
     }
   },
   {
-    "login": "NYT92",
-    "name": "Chamroeun Norin",
-    "url": "https://github.com/NYT92",
-    "location": "Phnom Penh, Cambodia",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/53612429?u=94e650fa34a08a526c808da3b09458575f3ce915&v=4",
-    "bio": "stupid cambodian developer at the age of 20...",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "artistdb",
-            "description": "An Open Database of SFW & NSFW artists",
-            "url": "https://github.com/nyt92org/artistdb"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "tangheng05",
     "name": "Tang Heng",
     "url": "https://github.com/tangheng05",
@@ -279,6 +260,25 @@
             "name": "khqr-rs",
             "description": "Rust implementation of KHQR, Cambodia's Bakong payment QR standard",
             "url": "https://github.com/tangheng05/khqr-rs"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "NYT92",
+    "name": "Chamroeun Norin",
+    "url": "https://github.com/NYT92",
+    "location": "Phnom Penh, Cambodia",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/53612429?u=94e650fa34a08a526c808da3b09458575f3ce915&v=4",
+    "bio": "stupid cambodian developer at the age of 20...",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "husbando",
+            "description": "waifu.pics but for man",
+            "url": "https://github.com/NYT92/husbando"
           }
         }
       ]

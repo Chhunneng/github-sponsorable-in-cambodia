@@ -4,7 +4,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 
 - Total: 29
 - Search Results: [GitHub Search](https://github.com/search?q=location%3ACambodia++is%3Asponsorable&type=users&ref=simplesearch)
-- Last update: Sun Nov 29 2026 04:35:22 GMT+0000 (Coordinated Universal Time)
+- Last update: Thu Dec 03 2026 22:47:54 GMT+0000 (Coordinated Universal Time)
 
 ----
 
@@ -72,6 +72,14 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 | [validatorjs](https://github.com/chantouchsek/validatorjs) | The validator-js library makes data validation in JavaScript very easy in both the browser and Node.js. |
 
 
+## [Moremi Vannak](https://github.com/rinn7e)
+    
+| [@rinn7e](https://github.com/rinn7e) | [❤️Sponsor](https://github.com/sponsors/rinn7e) |
+| --- | --- |
+| <img src="https://avatars.githubusercontent.com/u/8400953?u=8b07286613fd20500a411f3349ae15dd60db0deb&v=4" alt="" width="40" /> | Enthusiastic Functional Programmer, specialized in Haskell, Typescript(fp-ts), Purescript, and Elm. |
+| [cambodia-law-dataset](https://github.com/rinn7e/cambodia-law-dataset) | Cambodia Law Dataset |
+
+
 ## [pphat](https://github.com/pphatdev)
     
 | [@pphatdev](https://github.com/pphatdev) | [❤️Sponsor](https://github.com/sponsors/pphatdev) |
@@ -86,14 +94,6 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 | --- | --- |
 | <img src="https://avatars.githubusercontent.com/u/8064772?u=a243690fa6d1ddacc2a4bed6554bcb686085d152&v=4" alt="" width="40" /> | AI & DevOps |
 | [otp](https://github.com/putheakhem/otp) | Simple Laravel OTP generator and validator  |
-
-
-## [Moremi Vannak](https://github.com/rinn7e)
-    
-| [@rinn7e](https://github.com/rinn7e) | [❤️Sponsor](https://github.com/sponsors/rinn7e) |
-| --- | --- |
-| <img src="https://avatars.githubusercontent.com/u/8400953?u=8b07286613fd20500a411f3349ae15dd60db0deb&v=4" alt="" width="40" /> | Enthusiastic Functional Programmer, specialized in Haskell, Typescript(fp-ts), Purescript, and Elm. |
-| [cambodia-law-dataset](https://github.com/rinn7e/cambodia-law-dataset) | Cambodia Law Dataset |
 
 
 ## [Vathanak Sol](https://github.com/VathanakSol)
@@ -189,7 +189,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 | [@kanharithsok](https://github.com/kanharithsok) | [❤️Sponsor](https://github.com/sponsors/kanharithsok) |
 | --- | --- |
 | <img src="https://avatars.githubusercontent.com/u/12556875?u=ef7b5cfee6b4948b05a8d193ad039430d670f3ef&v=4" alt="" width="40" /> | ¯\_(ツ)_/¯ |
-| [browser-deck](https://github.com/kanharithsok/browser-deck) | BrowserDeck — multiple real browser sessions in one flexible workspace. |
+| <!-- no item --> | <!-- no description --> |
 
 
 ## [Veasna TEP](https://github.com/veasnawt)

@@ -152,6 +152,25 @@
     }
   },
   {
+    "login": "rinn7e",
+    "name": "Moremi Vannak",
+    "url": "https://github.com/rinn7e",
+    "location": "Phnom Penh, Cambodia",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/8400953?u=8b07286613fd20500a411f3349ae15dd60db0deb&v=4",
+    "bio": "Enthusiastic Functional Programmer, specialized in Haskell, Typescript(fp-ts), Purescript, and Elm.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "cambodia-law-dataset",
+            "description": "Cambodia Law Dataset",
+            "url": "https://github.com/rinn7e/cambodia-law-dataset"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "pphatdev",
     "name": "pphat",
     "url": "https://github.com/pphatdev",
@@ -184,25 +203,6 @@
             "name": "otp",
             "description": "Simple Laravel OTP generator and validator ",
             "url": "https://github.com/putheakhem/otp"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "rinn7e",
-    "name": "Moremi Vannak",
-    "url": "https://github.com/rinn7e",
-    "location": "Phnom Penh, Cambodia",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/8400953?u=8b07286613fd20500a411f3349ae15dd60db0deb&v=4",
-    "bio": "Enthusiastic Functional Programmer, specialized in Haskell, Typescript(fp-ts), Purescript, and Elm.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "cambodia-law-dataset",
-            "description": "Cambodia Law Dataset",
-            "url": "https://github.com/rinn7e/cambodia-law-dataset"
           }
         }
       ]
@@ -413,19 +413,11 @@
     "login": "kanharithsok",
     "name": "ggwp",
     "url": "https://github.com/kanharithsok",
-    "location": "Cambodia",
+    "location": "Phnom Penh, Cambodia",
     "avatarUrl": "https://avatars.githubusercontent.com/u/12556875?u=ef7b5cfee6b4948b05a8d193ad039430d670f3ef&v=4",
     "bio": "¯\\_(ツ)_/¯",
     "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "browser-deck",
-            "description": "BrowserDeck — multiple real browser sessions in one flexible workspace.",
-            "url": "https://github.com/kanharithsok/browser-deck"
-          }
-        }
-      ]
+      "edges": []
     }
   },
   {

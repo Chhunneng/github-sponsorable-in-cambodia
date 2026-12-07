@@ -2,9 +2,9 @@
 
 This repository is a list of GitHub users who are living in Cambodia and are sponsor-able.
 
-- Total: 29
+- Total: 30
 - Search Results: [GitHub Search](https://github.com/search?q=location%3ACambodia++is%3Asponsorable&type=users&ref=simplesearch)
-- Last update: Thu Dec 03 2026 22:47:54 GMT+0000 (Coordinated Universal Time)
+- Last update: Mon Dec 07 2026 05:10:00 GMT+0000 (Coordinated Universal Time)
 
 ----
 
@@ -158,6 +158,14 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 | --- | --- |
 | <img src="https://avatars.githubusercontent.com/u/110073572?u=a21e843bc8800325740ff6e956d9639f08dc2884&v=4" alt="" width="40" /> |  |
 | [Blissful-Skin](https://github.com/hakkimheng/Blissful-Skin) | <!-- no description --> |
+
+
+## [SeavIk](https://github.com/Seavik2142)
+    
+| [@Seavik2142](https://github.com/Seavik2142) | [❤️Sponsor](https://github.com/sponsors/Seavik2142) |
+| --- | --- |
+| <img src="https://avatars.githubusercontent.com/u/195069487?u=4b2f01e77abf14156e19267fc4fbe499ab17db6a&v=4" alt="" width="40" /> | Machine Learning and Software Developement.   |
+| [ChhlatAI](https://github.com/Seavik2142/ChhlatAI) | <!-- no description --> |
 
 
 ## [Hoeun Pichet](https://github.com/HoeunPichet)

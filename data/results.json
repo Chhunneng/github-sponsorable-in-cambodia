@@ -361,6 +361,25 @@
     }
   },
   {
+    "login": "Seavik2142",
+    "name": "SeavIk",
+    "url": "https://github.com/Seavik2142",
+    "location": "Cambodia",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/195069487?u=4b2f01e77abf14156e19267fc4fbe499ab17db6a&v=4",
+    "bio": "Machine Learning and Software Developement.\r\n\r\n",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "ChhlatAI",
+            "description": null,
+            "url": "https://github.com/Seavik2142/ChhlatAI"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "HoeunPichet",
     "name": "Hoeun Pichet",
     "url": "https://github.com/HoeunPichet",

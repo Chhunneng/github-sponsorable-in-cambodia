@@ -4,7 +4,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 
 - Total: 30
 - Search Results: [GitHub Search](https://github.com/search?q=location%3ACambodia++is%3Asponsorable&type=users&ref=simplesearch)
-- Last update: Mon Dec 07 2026 05:10:00 GMT+0000 (Coordinated Universal Time)
+- Last update: Tue Dec 08 2026 08:59:29 GMT+0000 (Coordinated Universal Time)
 
 ----
 
@@ -52,7 +52,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
     
 | [@cbrunnkvist](https://github.com/cbrunnkvist) | [❤️Sponsor](https://github.com/sponsors/cbrunnkvist) |
 | --- | --- |
-| <img src="https://avatars.githubusercontent.com/u/34006?u=59512a983166532d22c59bcc7e9c5b196f807207&v=4" alt="" width="40" /> | Also does @CasualSecurityInc things and drive @OpenRai   50% GPT, 20% Xiaomi Mimo, 30% Deepseek |
+| <img src="https://avatars.githubusercontent.com/u/34006?u=59512a983166532d22c59bcc7e9c5b196f807207&v=4" alt="" width="40" /> | Also does @CasualSecurityInc things and drive @OpenRai  ❱❱ Currently on Codex/GPT. |
 | [NanoNymNault](https://github.com/cbrunnkvist/NanoNymNault) | Proof-of-Concept fork of Nault (the Nano web wallet) integrating a lightweight Nostr client to enable private, unlinkable payments using a new type of reusable pseudonym address called a NanoNym. |
 
 

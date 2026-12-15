@@ -4,7 +4,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 
 - Total: 30
 - Search Results: [GitHub Search](https://github.com/search?q=location%3ACambodia++is%3Asponsorable&type=users&ref=simplesearch)
-- Last update: Tue Dec 08 2026 08:59:29 GMT+0000 (Coordinated Universal Time)
+- Last update: Tue Dec 15 2026 17:36:30 GMT+0000 (Coordinated Universal Time)
 
 ----
 
@@ -80,7 +80,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 | [cambodia-law-dataset](https://github.com/rinn7e/cambodia-law-dataset) | Cambodia Law Dataset |
 
 
-## [pphat](https://github.com/pphatdev)
+## [LEAT Sophat](https://github.com/pphatdev)
     
 | [@pphatdev](https://github.com/pphatdev) | [❤️Sponsor](https://github.com/sponsors/pphatdev) |
 | --- | --- |
@@ -160,12 +160,12 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 | [Blissful-Skin](https://github.com/hakkimheng/Blissful-Skin) | <!-- no description --> |
 
 
-## [SeavIk](https://github.com/Seavik2142)
+## [SeavIk](https://github.com/Seavik168)
     
-| [@Seavik2142](https://github.com/Seavik2142) | [❤️Sponsor](https://github.com/sponsors/Seavik2142) |
+| [@Seavik168](https://github.com/Seavik168) | [❤️Sponsor](https://github.com/sponsors/Seavik168) |
 | --- | --- |
-| <img src="https://avatars.githubusercontent.com/u/195069487?u=4b2f01e77abf14156e19267fc4fbe499ab17db6a&v=4" alt="" width="40" /> | Machine Learning and Software Developement.   |
-| [ChhlatAI](https://github.com/Seavik2142/ChhlatAI) | <!-- no description --> |
+| <img src="https://avatars.githubusercontent.com/u/195069487?u=4b2f01e77abf14156e19267fc4fbe499ab17db6a&v=4" alt="" width="40" /> | Software Engineer  |
+| [ChhlatAI](https://github.com/Seavik168/ChhlatAI) | <!-- no description --> |
 
 
 ## [Hoeun Pichet](https://github.com/HoeunPichet)

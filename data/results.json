@@ -172,7 +172,7 @@
   },
   {
     "login": "pphatdev",
-    "name": "pphat",
+    "name": "LEAT Sophat",
     "url": "https://github.com/pphatdev",
     "location": "Cambodia",
     "avatarUrl": "https://avatars.githubusercontent.com/u/65520537?u=98073942283017c3fea726f5cb4e003a385211ee&v=4",
@@ -361,19 +361,19 @@
     }
   },
   {
-    "login": "Seavik2142",
+    "login": "Seavik168",
     "name": "SeavIk",
-    "url": "https://github.com/Seavik2142",
+    "url": "https://github.com/Seavik168",
     "location": "Cambodia",
     "avatarUrl": "https://avatars.githubusercontent.com/u/195069487?u=4b2f01e77abf14156e19267fc4fbe499ab17db6a&v=4",
-    "bio": "Machine Learning and Software Developement.\r\n\r\n",
+    "bio": "Software Engineer\r\n",
     "pinnedItems": {
       "edges": [
         {
           "node": {
             "name": "ChhlatAI",
             "description": null,
-            "url": "https://github.com/Seavik2142/ChhlatAI"
+            "url": "https://github.com/Seavik168/ChhlatAI"
           }
         }
       ]

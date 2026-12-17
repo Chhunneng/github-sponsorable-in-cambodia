@@ -4,7 +4,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 
 - Total: 30
 - Search Results: [GitHub Search](https://github.com/search?q=location%3ACambodia++is%3Asponsorable&type=users&ref=simplesearch)
-- Last update: Tue Dec 15 2026 17:36:30 GMT+0000 (Coordinated Universal Time)
+- Last update: Thu Dec 17 2026 03:53:29 GMT+0000 (Coordinated Universal Time)
 
 ----
 

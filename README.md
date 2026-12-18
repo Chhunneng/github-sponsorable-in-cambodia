@@ -4,7 +4,7 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 
 - Total: 30
 - Search Results: [GitHub Search](https://github.com/search?q=location%3ACambodia++is%3Asponsorable&type=users&ref=simplesearch)
-- Last update: Thu Dec 17 2026 03:53:29 GMT+0000 (Coordinated Universal Time)
+- Last update: Fri Dec 18 2026 03:10:24 GMT+0000 (Coordinated Universal Time)
 
 ----
 
@@ -40,20 +40,20 @@ This repository is a list of GitHub users who are living in Cambodia and are spo
 | [checkitout](https://github.com/rin-yato/checkitout) | The payment service that you'll never need |
 
 
-## [BAN Sothen](https://github.com/bsthen)
-    
-| [@bsthen](https://github.com/bsthen) | [❤️Sponsor](https://github.com/sponsors/bsthen) |
-| --- | --- |
-| <img src="https://avatars.githubusercontent.com/u/67461012?u=7af35d5403e360b21e8ab20d63082140e636597f&v=4" alt="" width="40" /> |  |
-| [bakong-khqr](https://github.com/bsthen/bakong-khqr) | A Python package for generating payment transactions compliant with the Bakong KHQR standard. |
-
-
 ## [Conny Brunnkvist](https://github.com/cbrunnkvist)
     
 | [@cbrunnkvist](https://github.com/cbrunnkvist) | [❤️Sponsor](https://github.com/sponsors/cbrunnkvist) |
 | --- | --- |
 | <img src="https://avatars.githubusercontent.com/u/34006?u=59512a983166532d22c59bcc7e9c5b196f807207&v=4" alt="" width="40" /> | Also does @CasualSecurityInc things and drive @OpenRai  ❱❱ Currently on Codex/GPT. |
 | [NanoNymNault](https://github.com/cbrunnkvist/NanoNymNault) | Proof-of-Concept fork of Nault (the Nano web wallet) integrating a lightweight Nostr client to enable private, unlinkable payments using a new type of reusable pseudonym address called a NanoNym. |
+
+
+## [BAN Sothen](https://github.com/bsthen)
+    
+| [@bsthen](https://github.com/bsthen) | [❤️Sponsor](https://github.com/sponsors/bsthen) |
+| --- | --- |
+| <img src="https://avatars.githubusercontent.com/u/67461012?u=7af35d5403e360b21e8ab20d63082140e636597f&v=4" alt="" width="40" /> |  |
+| [bakong-khqr](https://github.com/bsthen/bakong-khqr) | A Python package for generating payment transactions compliant with the Bakong KHQR standard. |
 
 
 ## [munyoudoum](https://github.com/munyoudoum)

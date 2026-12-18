@@ -76,25 +76,6 @@
     }
   },
   {
-    "login": "bsthen",
-    "name": "BAN Sothen",
-    "url": "https://github.com/bsthen",
-    "location": "Phnom Penh, Cambodia",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/67461012?u=7af35d5403e360b21e8ab20d63082140e636597f&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "bakong-khqr",
-            "description": "A Python package for generating payment transactions compliant with the Bakong KHQR standard.",
-            "url": "https://github.com/bsthen/bakong-khqr"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "cbrunnkvist",
     "name": "Conny Brunnkvist",
     "url": "https://github.com/cbrunnkvist",
@@ -108,6 +89,25 @@
             "name": "NanoNymNault",
             "description": "Proof-of-Concept fork of Nault (the Nano web wallet) integrating a lightweight Nostr client to enable private, unlinkable payments using a new type of reusable pseudonym address called a NanoNym.",
             "url": "https://github.com/cbrunnkvist/NanoNymNault"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "bsthen",
+    "name": "BAN Sothen",
+    "url": "https://github.com/bsthen",
+    "location": "Phnom Penh, Cambodia",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/67461012?u=7af35d5403e360b21e8ab20d63082140e636597f&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "bakong-khqr",
+            "description": "A Python package for generating payment transactions compliant with the Bakong KHQR standard.",
+            "url": "https://github.com/bsthen/bakong-khqr"
           }
         }
       ]
